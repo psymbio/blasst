@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "blasst"
+dynamic = ["version"]
+description = "BLASST line-noise removal for EEG and other biomedical signals (Python port of BLASST Standalone)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Maeghal Jain" }, { email = "maeghaljain@gmail.com" }]
+keywords = ["EEG", "MEG", "line noise", "power line", "artifact removal", "signal processing", "neuroscience"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+]
+
+[project.optional-dependencies]
+mne = ["mne>=1.6"]
+test = ["pytest>=7", "mne>=1.6"]
+
+[project.urls]
+Homepage = "https://psymbio.github.io/"
+Repository = "https://github.com/psymbio/blasst"
+Issues = "https://github.com/psymbio/blasst/issues"
+Changelog = "https://github.com/psymbio/blasst/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/blasst/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/blasst"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/examples", "/README.md", "/CHANGELOG.md", "/CITATION.cff", "/LICENSE", "/NOTICE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error::DeprecationWarning:blasst"]

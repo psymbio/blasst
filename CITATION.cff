@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the BLASST method paper and this package."
+title: "blasst: BLASST line-noise removal in Python"
+version: 1.0.0
+license: Apache-2.0
+authors:
+  - family-names: "Jain"
+    given-names: "Maeghal"
+    email: "maeghaljain@gmail.com"
+repository-code: "https://github.com/psymbio/blasst"
+preferred-citation:
+  type: article
+  title: "BLASST: Band Limited Atomic Sampling With Spectral Tuning With Applications to Utility Line Noise Filtering"
+  authors:
+    - family-names: Ball
+      given-names: Kenneth R.
+    - family-names: Hairston
+      given-names: W. David
+    - family-names: Franaszczuk
+      given-names: Piotr J.
+    - family-names: Robbins
+      given-names: Kay A.
+  journal: "IEEE Transactions on Biomedical Engineering"
+  volume: 64
+  issue: 9
+  start: 2276
+  end: 2287
+  year: 2017
+  doi: "10.1109/TBME.2016.2632119"
+references:
+  - type: article
+    title: "Comparing line-noise removal algorithms for EEG data processing"
+    authors:
+      - family-names: Maruyama
+        given-names: Yasuhisa
+      - family-names: Yoshimura
+        given-names: Natsue
+      - family-names: Pedapati
+        given-names: Ernest V.
+      - family-names: Erickson
+        given-names: Craig A.
+      - family-names: Ball
+        given-names: Kenneth R.
+      - family-names: Robbins
+        given-names: Kay A.
+      - family-names: Miyakoshi
+        given-names: Makoto
+    journal: "Cortex"
+    year: 2026
+    doi: "10.1016/j.cortex.2026.11.005"
+  - type: software
+    title: "BLASST Standalone (EEGLAB plugin)"
+    version: 1.0.0
+    license: Apache-2.0
+    authors:
+      - family-names: Miyakoshi
+        given-names: Makoto

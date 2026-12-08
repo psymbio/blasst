@@ -1,0 +1,24 @@
+blasst -- Python port of BLASST Standalone v1.0.0
+Copyright 2026 Maeghal Jain
+
+This product is a port of BLASST Standalone v1.0.0, an EEGLAB plugin (MATLAB,
+Apache License 2.0): the packages +blasstcore, +blasstoptACH and
++blasstdispatch and blasst_standalone.m.
+
+  Standalone integration and performance optimization: Makoto Miyakoshi.
+
+  Original BLASST (Band Limited Atomic Sampling with Spectral Tuning) MATLAB
+  code: Kenneth R. Ball, 2015, Apache License 2.0. Public sources: PREP /
+  EEG-Clean-Tools and VisLab/blasst.
+
+Method:
+  K. R. Ball, W. D. Hairston, P. J. Franaszczuk, K. A. Robbins (2017).
+  BLASST: Band Limited Atomic Sampling With Spectral Tuning With Applications
+  to Utility Line Noise Filtering. IEEE Transactions on Biomedical
+  Engineering, 64(9), 2276-2287. doi:10.1109/TBME.2016.2632119
+
+Comparative evaluation:
+  Y. Maruyama, N. Yoshimura, E. V. Pedapati, C. A. Erickson, K. R. Ball,
+  K. A. Robbins, M. Miyakoshi (2026). Comparing line-noise removal algorithms
+  for EEG data processing. Cortex (online November 7, 2026).
+  doi:10.1016/j.cortex.2026.11.005
